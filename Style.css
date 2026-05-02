@@ -1,0 +1,95 @@
+body {
+  background: #ec7676;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+  margin: 0;
+  font-family: Arial;
+  color: white;
+}
+
+h2 {
+  margin-bottom: 30px;
+}
+
+
+.word::before{
+  content: "";
+  animation-name: Type;
+  animation-duration: 2s;
+  animation-fill-mode: forwards;
+
+}
+
+@keyframes Type{
+ 0%{
+content: "W";
+ }
+ 5%{
+content: "Wo";
+ }
+10%{
+content: "WoW";
+}
+15%{
+ content: " WoW !!!";
+}
+20%{
+content: "WoW !!! N";
+}
+25%{
+content: "WoW !!! No";
+}
+40%{
+content: "WoW !!! Now ";
+}
+ 100%{
+   content: "WoW !!! Now i can see you ";
+ }
+
+}
+.eyes {
+  display: flex;
+  gap: 30px;
+}
+
+.eye {
+  width: 200px;
+  height: 300px;
+  background: white;
+  border-radius: 30%;
+  position: relative;
+}
+
+.Twe {
+  width: 40px;
+  height: 60px;
+  background: #333;
+  border-radius: 50%;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  animation: moveEyes 1s infinite alternate ease-in-out;
+  animation-fill-mode: both;
+}
+
+@keyframes moveEyes {
+  0% {
+    transform: translate(-50%, -50%) translateX(-20px);
+  }
+  100% {
+    transform: translate(-50%, -50%) translateX(20px);
+  }
+}
+
+@keyframes moveText {
+  0% {
+    transform: translate(-50%, -50%) translateX(-25px);
+  }
+  100% {
+    transform: translate(-50%, -50%) translateX(25px);
+  }
+}
